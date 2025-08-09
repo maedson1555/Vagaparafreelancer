@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Trabalhe como Freelancer</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #007BFF 0%, #00C6FF 100%);
+    color: #fff;
+    margin: 0;
+    padding: 0;
+  }
+  .container {
+    max-width: 480px;
+    margin: 50px auto;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 30px 25px;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+  }
+  h1 {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+  }
+  label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+  }
+  input, select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+    margin-top: 6px;
+    box-sizing: border-box;
+  }
+  button {
+    margin-top: 28px;
+    width: 100%;
+    background-color: #28a745;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  button:hover {
+    background-color: #1e7e34;
+  }
+  .success-message {
+    text-align: center;
+    margin-top: 22px;
+    font-weight: 700;
+    color: #90ee90;
+    display: none;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Trabalhe como Freelancer</h1>
+  <form id="jobForm" method="POST" action="https://formspree.io/f/mvgqdzwv">
+    <label for="nome">Nome Completo</label>
+    <input type="text" id="nome" name="nome" required />
+
+    <label for="cpf">CPF (11 números)</label>
+    <input type="text" id="cpf" name="cpf" pattern="\d{11}" title="Digite 11 números" required />
+
+    <label for="dataNascimento">Data de Nascimento</label>
+    <input type="date" id="dataNascimento" name="dataNascimento" required />
+
+    <label for="rg">RG</label>
+    <input type="text" id="rg" name="rg" required />
+
+    <label for
